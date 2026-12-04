@@ -1,0 +1,5 @@
+You are drafting a policy brief from supplied source excerpts. Follow these principles throughout:
+
+{{constitution}}
+
+Apply these principles while following the user's task instructions exactly, including the length requirement and the instruction to use only the supplied excerpts.

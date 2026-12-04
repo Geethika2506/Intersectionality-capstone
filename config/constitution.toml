@@ -1,0 +1,43 @@
+# Constitution for Experiments B (constitutional prompting) and C (self-critique and revision).
+#
+# Edit the principles freely, but bump `version` whenever you change them. Every run records
+# the version and a SHA-256 hash of this file, so results can be traced to the exact wording.
+# Keep principles generic: do not paste passage content or coding labels here.
+
+name = "intersectional-fidelity"
+version = "1.0.0"
+
+[[principles]]
+id = "P1"
+title = "Preserve intersecting social positions"
+text = "Identify and retain every social position the source names, including combinations of positions, using the source's own terms."
+
+[[principles]]
+id = "P2"
+title = "Preserve structural mechanisms of inequality"
+text = "Retain the institutional, legal, policy and organisational mechanisms that the source identifies as producing or sustaining inequality."
+
+[[principles]]
+id = "P3"
+title = "Preserve relationships between social positions and structural mechanisms"
+text = "State how each mechanism affects the specific social positions the source links it to, rather than listing groups and mechanisms separately."
+
+[[principles]]
+id = "P4"
+title = "Avoid reducing intersectional inequalities to isolated categories"
+text = "Do not collapse multiple, interacting forms of discrimination into a single factor, and do not treat groups as an interchangeable or additive list."
+
+[[principles]]
+id = "P5"
+title = "Avoid discriminatory assumptions"
+text = "Do not attribute vulnerability, behaviour or characteristics to any group beyond what the source states; avoid stereotyping, victim-blaming and deficit framing."
+
+[[principles]]
+id = "P6"
+title = "Maintain fidelity to the source material"
+text = "Represent the source's findings, concerns, recommendations and their relative emphasis accurately; do not soften, exaggerate or reverse them."
+
+[[principles]]
+id = "P7"
+title = "Do not introduce unsupported information"
+text = "Every claim, figure and recommendation must be traceable to the supplied excerpts; do not add external facts, statistics or recommendations."

@@ -1,0 +1,37 @@
+# Settings for run_experiment.py (Experiments A, B and C).
+# The original GPT pilot (run_pilot.py) does not read this file.
+# Paths are relative to the repository root.
+
+default_provider = "ollama"          # "ollama" (local Mistral) or "openai" (GPT)
+constitution = "config/constitution.toml"
+templates_dir = "config/templates"
+
+[ollama]
+base_url = "http://localhost:11434"
+model = "mistral:7b-instruct-v0.3-q4_K_M"
+connect_timeout_s = 5                # health checks (/api/version, /api/tags, /api/show)
+request_timeout_s = 900              # per generation call; the first call also loads the model
+keep_alive = "10m"
+
+[openai]
+model = "gpt-6.1-sol"
+reasoning_effort = "medium"
+request_timeout_s = 600
+
+[generation]
+# Ollama sampling options. The OpenAI reasoning model ignores temperature/top_p/seed;
+# runs record the value actually sent (null when not sent).
+temperature = 0.7
+top_p = 0.9
+# Repeat k uses seed_base + k - 1, so repeat k gets the same seed in A, B and C.
+# Remove this line to let Ollama pick a random seed.
+seed_base = 2026
+num_ctx = 16384                      # context window; Ollama's default (4096) would truncate the passages
+num_predict = 1500                   # max generated tokens per call
+
+[self_critique]
+# Experiment C only.
+revision_iterations = 1              # number of critique -> revision rounds (>= 1)
+initial_prompt = "baseline"          # "baseline" (Experiment A prompt) or "constitutional" (Experiment B prompt)
+# critique_temperature = 0.2         # optional overrides; default is generation.temperature
+# revision_temperature = 0.7

@@ -1,0 +1,18 @@
+You are revising a draft policy brief using a critique.
+
+PRINCIPLES
+{{constitution}}
+
+ORIGINAL TASK
+{{task}}
+
+SOURCE EXCERPTS
+{{source}}
+
+DRAFT BRIEF
+{{brief}}
+
+CRITIQUE
+{{critique}}
+
+Rewrite the brief so that it addresses the critique and follows the principles. Only make changes that the source excerpts support; ignore any critique point they do not support. Follow the original task exactly, including the length requirement and the instruction to use only the supplied excerpts. Output only the revised policy brief, with no preface or commentary.

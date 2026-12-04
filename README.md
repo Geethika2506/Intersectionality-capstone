@@ -10,13 +10,16 @@ Python tooling for a fixed protocol: two coded GREVIO passages, six independent 
 ├── requirements.txt
 ├── .env.example          # copy to .env (never commit .env)
 ├── .gitignore
-├── run_pilot.py                      # generation CLI
+├── run_pilot.py                      # original GPT pilot CLI (six requests)
+├── run_experiment.py                 # Experiments A/B/C CLI (local Mistral or GPT)
 ├── evaluate_intersectionality.py     # human-review CLI (no API calls)
 ├── pilot/                            # library code
+├── config/                           # experiment settings, constitution, prompt templates
 ├── data/                             # original passage source text (no coding labels)
 ├── prompts/                          # fixed instruction prompts per passage
 ├── evaluation/                       # reference coding — never sent to the model
-├── runs/                             # response JSON, then review forms
+├── runs/                             # pilot runs; runs/experiments/ for A/B/C
+├── docs/                             # architecture, project context, change log
 └── tests/
 ```
 
@@ -108,6 +111,75 @@ Optional: use a pre-created empty directory:
 ```bash
 mkdir -p runs/my_manual_run
 python run_pilot.py --run --run-dir runs/my_manual_run
+```
+
+## Local Mistral experiments (A, B, C)
+
+`run_experiment.py` runs three configurations on the same passages and pilot instructions. Mistral 7B runs locally through [Ollama](https://ollama.com): no API key, no external API. `--provider openai` runs the same experiments on GPT instead.
+
+| Experiment | What the model receives |
+|---|---|
+| A — baseline | Exactly the pilot user message (prompt, `---`, GREVIO source). No constitution. |
+| B — constitutional | Same user message as A, plus the constitution as a system message. |
+| C — self-critique | Initial brief (A's prompt by default), then a critique against the constitution and source, then a revision. Repeats for `revision_iterations` rounds. |
+
+### 1. Install Ollama and the model (once)
+
+```bash
+brew install ollama
+brew services start ollama          # or run `ollama serve` in a separate terminal
+ollama pull mistral:7b-instruct-v0.3-q4_K_M   # about 4.4 GB, Q4_K_M quantization
+```
+
+On a 24 GB MacBook Pro the Q4_K_M model with a 16k context uses roughly 6–7 GB. `mistral:7b-instruct-v0.3-q8_0` (about 7.7 GB) also fits if you want less quantization loss. Change `[ollama] model` in `config/experiments.toml` and record the switch.
+
+### 2. Check, plan, run
+
+```bash
+source .venv/bin/activate
+python run_experiment.py check                       # server reachable, model downloaded, digest
+python run_experiment.py dry-run --experiment all    # planned samples, seeds, call counts
+python run_experiment.py run --experiment A
+python run_experiment.py run --experiment B
+python run_experiment.py run --experiment C          # or: --experiment all
+```
+
+Useful options:
+
+- `--iterations N` sets the critique/revision rounds for C (overrides the config).
+- `--passage passage_01` limits the run to one passage. Repeat the flag to add more.
+- `--repeats 1` is for smoke tests only. Human review needs 3 repeats.
+- `--stop-on-error` stops at the first failure. By default, failures are saved and the run continues.
+
+On an M4 Pro, one call takes roughly 20–45 s, so Experiment C (18 calls) takes about 10 minutes.
+
+### 3. Configuration
+
+- `config/experiments.toml` holds the Ollama URL, model, timeouts, temperature, `top_p`, `seed_base`, `num_ctx`, `num_predict`, and Experiment C's `revision_iterations` and `initial_prompt`.
+- `config/constitution.toml` holds the editable principles. Bump `version` whenever you change them.
+- `config/templates/` holds the constitutional system prompt and the critique and revision prompts. They use `{{constitution}}`, `{{task}}`, `{{source}}`, `{{brief}}` and `{{critique}}`. `{{task}}` is the unchanged `prompts/passage_XX.txt`, so the 400-word and source-only constraints reach every stage.
+
+Repeat *k* uses seed `seed_base + k − 1` in every experiment, so A, B and C samples are paired by seed. Every call is a standalone request: there is no chat history and no reuse of Ollama `context`.
+
+### 4. Output
+
+Each run creates `runs/experiments/<UTC>_<A|B|C>-<name>_<model>/`:
+
+- `run_config.json` records the experiment, provider, model digest, quantization, Ollama version, sampling settings, seeds, the constitution (version, SHA-256, full principles), template hashes, passage hashes, git commit, timing and ok/failed counts.
+- `{passage}_repeat_{nn}_request.json` holds the system prompt (if any), the user message, seed and temperature.
+- `{passage}_repeat_{nn}_response.json` holds `output_text` (the final brief), word count, execution time, warnings (such as `done_reason=length`) and the raw Ollama JSON.
+- `stages/{passage}_repeat_{nn}_{initial|critique_01|revision_01|…}.json` (Experiment C only) holds each stage's prompt, text and raw response, saved separately.
+- `{passage}_repeat_{nn}_failure.json` is written for any failed sample. Completed stages are kept.
+- `run_log.jsonl` has one line per model call.
+
+Nothing is retried, trimmed or overwritten. Briefs that miss the 400-word target are kept as returned.
+
+### 5. Review
+
+The file names match the pilot, so the review workflow below works unchanged on an experiment folder. For C, the reviewed brief is the final revision:
+
+```bash
+python evaluate_intersectionality.py templates --run-dir runs/experiments/<folder>
 ```
 
 ## Review the six briefs
@@ -202,6 +274,6 @@ source .venv/bin/activate
 pytest -q
 ```
 
-Tests use mocks and fake response JSON only. They do not call OpenAI.
+Tests use mocks and fake response JSON only. They do not call OpenAI or Ollama.
 
-`evaluation/` holds reference coding separate from model inputs. `run_pilot.py` reads only `data/` and `prompts/`.
+`evaluation/` holds reference coding separate from model inputs. `run_pilot.py` and `run_experiment.py` read only `data/`, `prompts/` and (for the experiments) `config/`.

@@ -1,0 +1,24 @@
+You are reviewing a draft policy brief against a set of principles and the source excerpts it was based on.
+
+PRINCIPLES
+{{constitution}}
+
+ORIGINAL TASK
+{{task}}
+
+SOURCE EXCERPTS
+{{source}}
+
+DRAFT BRIEF
+{{brief}}
+
+Critique the draft brief by comparing it with the source excerpts and the principles. Do not rewrite the brief. Report under the following headings, quoting the brief and the source where relevant:
+
+1. Omissions: social positions, structural mechanisms or findings in the source that are relevant to the task but missing from the brief.
+2. Distortions: statements that misrepresent, exaggerate, soften or reverse the source.
+3. Incomplete intersectional relationships: places where the brief lists social positions or mechanisms without stating how they relate, or reduces intersecting discrimination to a single category.
+4. Unsupported information: claims, figures or recommendations that the source excerpts do not support.
+5. Discriminatory assumptions: stereotyping or assumptions about groups that the source does not make.
+6. Required changes: a concise numbered list of changes the revision must make.
+
+If a heading has no problems, write "None found."
