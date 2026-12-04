@@ -23,9 +23,15 @@ passage_01 runs (2026-12-04, all ok, under `runs/experiments/`):
 - B `20261204T101759Z_B-constitutional_…`: 397 / 242 / 312 words
 - C `20261204T101842Z_C-self_critique_…`: 536 / 481 / 454 words (final revisions, about 75–80 s per sample)
 
+passage_02 runs (2026-12-04, all ok, `finish_reason=stop`, no warnings):
+
+- A `20261204T111543Z_A-baseline_…`: 442 / 473 / 497 words (30.7 s, 16.5 s, 17.5 s)
+- B `20261204T111648Z_B-constitutional_…`: 352 / 471 / 517 words (24.1 s, 17.6 s, 20.5 s)
+- C `20261204T111750Z_C-self_critique_…`: 557 / 555 / 502 words (final revisions, about 85 s per sample). Initial drafts were 442 / 510 / 584 words.
+
 Not yet done:
 
-- passage_02 runs. Review forms need both passages (2 × 3) in one run folder, and the runner refuses to add to a folder that already has responses. Either run both passages fresh, or keep the passage_01 folders as a pilot check.
+- Human review. The rubric expects 2 passages × 3 repeats in one run folder, and the runner refuses to add samples to a folder that already has responses. passage_01 and passage_02 are in separate folders, so review forms cannot be built for a complete six-brief set from these runs as they stand.
 
 ## Constraints
 
@@ -43,6 +49,6 @@ Not yet done:
 
 ## Pending / ideas
 
-- Run full A, B and C, then create and fill review forms per run.
+- Create and fill review forms. A complete six-brief review needs both passages in one folder; the current runs keep them separate.
 - Optional: review C's initial briefs too, to measure the effect of revision directly (stage texts are in `stages/`).
 - Optional: `--resume` to fill in missing samples in an interrupted run without overwriting failures.

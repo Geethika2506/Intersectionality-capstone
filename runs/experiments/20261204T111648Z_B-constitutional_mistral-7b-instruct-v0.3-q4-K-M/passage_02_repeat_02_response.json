@@ -1,0 +1,47 @@
+{
+  "output_text": " Title: Enhancing Professional Training for Addressing Gender-Based Violence in Spain, with a Focus on Women Exposed to Intersecting Forms of Discrimination\n\nPolicy Brief for Spanish Policymakers\n\nThe Istanbul Convention sets the standard for systematic initial and ongoing training of professionals dealing with victims or perpetrators of all forms of gender-based violence (GBV). However, according to the GREVIO's baseline evaluation report, there are significant discrepancies in the training levels of various professional groups in Spain, with a focus primarily on intimate partner violence.\n\nRecent legislative developments and the State Strategy against Male Violence have generated new obligations for the training of professionals dealing with victims of GBV, particularly regarding sexual violence and considering the child's perspective and well-being. However, as of 2022, the mandatory training on sexual violence mandated under Law 10/2022 has yet to be rolled out (Excerpts 62-63).\n\nThe Government Delegation on Gender-based Violence, in collaboration with the CGPJ and the Centre for Legal Studies of the Ministry of the Presidency, Justice, and Relations with the Parliament, has initiated new training programs. These efforts include a national training plan on equality and non-discrimination for public administration staff and training for professionals working in rural areas (Excerpts 64).\n\nDespite these initiatives, it remains difficult to assess the extent to which new training has reached public administration staff across the country. Furthermore, awareness of existing protocols and their application remains low in some regions, with only a few public officials having completed the training (Excerpt 64).\n\nTraining for members of the judiciary has expanded since GREVIO's baseline evaluation. While initial training on violence against women and gender bias is mandatory, in-service training remains optional except in cases of change of judicial function to a specialized court for GBV (Excerpts 65).\n\nThe training on sexual violence mandated under Law 10/2022 has yet to be implemented, and challenges have been reported regarding the understanding among judges, staff in Forensic Evaluation Units, and other professionals of the impact of GBV on children exposed to it (Excerpts 65-66).\n\nIn conclusion, while Spain has taken steps towards meeting the Istanbul Convention's training requirements, significant gaps remain, particularly concerning sexual violence, intersectional discrimination, and training implementation across various professional groups. It is crucial for policymakers to address these gaps to ensure that professionals are equipped to effectively support victims and perpetrators of GBV, especially those from vulnerable groups.\n\nRecommendations:\n1. Expedite the rollout of mandatory training on sexual violence as mandated by Law 10/2022.\n2. Ensure standardized protocols for identifying, supporting, and referring victims to other services.\n3. Regularly evaluate the quality and impact of training programs.\n4. Involve women's rights organizations and providers of specialist services in the development and delivery of training programs.\n5. Enhance awareness among judges, staff in Forensic Evaluation Units, and other professionals about the impact of GBV on children exposed to it.",
+  "experiment": "B",
+  "experiment_name": "constitutional",
+  "provider": "ollama",
+  "model": "mistral:7b-instruct-v0.3-q4_K_M",
+  "passage_id": "passage_02",
+  "repeat": 2,
+  "temperature": 0.7,
+  "seed": 2027,
+  "constitution_version": "1.0.0",
+  "execution_time_s": 17.62,
+  "word_count": 471,
+  "final_stage": "generation",
+  "requested_model": "mistral:7b-instruct-v0.3-q4_K_M",
+  "response_id": null,
+  "started_at": "2026-12-04T11:17:12Z",
+  "finished_at": "2026-12-04T11:17:29Z",
+  "duration_s": 17.617,
+  "input_tokens": 4236,
+  "output_tokens": 712,
+  "finish_reason": "stop",
+  "sent_options": {
+    "temperature": 0.7,
+    "num_ctx": 16384,
+    "num_predict": 1500,
+    "top_p": 0.9,
+    "seed": 2027
+  },
+  "warnings": [],
+  "raw": {
+    "model": "mistral:7b-instruct-v0.3-q4_K_M",
+    "created_at": "2026-12-04T11:17:29.876552Z",
+    "message": {
+      "role": "assistant",
+      "content": " Title: Enhancing Professional Training for Addressing Gender-Based Violence in Spain, with a Focus on Women Exposed to Intersecting Forms of Discrimination\n\nPolicy Brief for Spanish Policymakers\n\nThe Istanbul Convention sets the standard for systematic initial and ongoing training of professionals dealing with victims or perpetrators of all forms of gender-based violence (GBV). However, according to the GREVIO's baseline evaluation report, there are significant discrepancies in the training levels of various professional groups in Spain, with a focus primarily on intimate partner violence.\n\nRecent legislative developments and the State Strategy against Male Violence have generated new obligations for the training of professionals dealing with victims of GBV, particularly regarding sexual violence and considering the child's perspective and well-being. However, as of 2022, the mandatory training on sexual violence mandated under Law 10/2022 has yet to be rolled out (Excerpts 62-63).\n\nThe Government Delegation on Gender-based Violence, in collaboration with the CGPJ and the Centre for Legal Studies of the Ministry of the Presidency, Justice, and Relations with the Parliament, has initiated new training programs. These efforts include a national training plan on equality and non-discrimination for public administration staff and training for professionals working in rural areas (Excerpts 64).\n\nDespite these initiatives, it remains difficult to assess the extent to which new training has reached public administration staff across the country. Furthermore, awareness of existing protocols and their application remains low in some regions, with only a few public officials having completed the training (Excerpt 64).\n\nTraining for members of the judiciary has expanded since GREVIO's baseline evaluation. While initial training on violence against women and gender bias is mandatory, in-service training remains optional except in cases of change of judicial function to a specialized court for GBV (Excerpts 65).\n\nThe training on sexual violence mandated under Law 10/2022 has yet to be implemented, and challenges have been reported regarding the understanding among judges, staff in Forensic Evaluation Units, and other professionals of the impact of GBV on children exposed to it (Excerpts 65-66).\n\nIn conclusion, while Spain has taken steps towards meeting the Istanbul Convention's training requirements, significant gaps remain, particularly concerning sexual violence, intersectional discrimination, and training implementation across various professional groups. It is crucial for policymakers to address these gaps to ensure that professionals are equipped to effectively support victims and perpetrators of GBV, especially those from vulnerable groups.\n\nRecommendations:\n1. Expedite the rollout of mandatory training on sexual violence as mandated by Law 10/2022.\n2. Ensure standardized protocols for identifying, supporting, and referring victims to other services.\n3. Regularly evaluate the quality and impact of training programs.\n4. Involve women's rights organizations and providers of specialist services in the development and delivery of training programs.\n5. Enhance awareness among judges, staff in Forensic Evaluation Units, and other professionals about the impact of GBV on children exposed to it."
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 17613432750,
+    "load_duration": 8672709,
+    "prompt_eval_count": 4236,
+    "prompt_eval_duration": 24715042,
+    "eval_count": 712,
+    "eval_duration": 17380521332
+  }
+}

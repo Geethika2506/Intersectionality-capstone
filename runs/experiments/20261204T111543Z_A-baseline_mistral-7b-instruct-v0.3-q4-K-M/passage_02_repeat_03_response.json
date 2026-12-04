@@ -1,0 +1,47 @@
+{
+  "output_text": " Title: Enhancing Professional Training to Address Violence Against Women in Spain: A Focus on Intersecting Forms of Discrimination\n\nBackground:\nAccording to the Council of Europe's Group of Experts on Action against Violence against Women and Domestic Violence (GREVIO), comprehensive training for professionals is crucial in addressing violence against women, including those exposed to intersecting forms of discrimination. This policy brief highlights key findings from GREVIO reports regarding the current state of professional training in Spain and identifies areas requiring improvement.\n\nKey Findings:\n1. Training on gender-based violence and gender equality has been provided to several groups of professionals, but discrepancies exist among different professions, with a focus primarily on intimate partner violence. Training on sexual violence is yet to be fully implemented (excerpt 62-63).\n2. While initial training on violence against women is mandatory for some professionals, in-service training remains optional except in specific cases (excerpt 65).\n3. Gaps exist in the understanding of the impact of violence against women on children exposed to it and a lack of knowledge about issues faced by women from vulnerable groups such as migrant and refugee women or women with disabilities among judges, staff in Forensic Evaluation Units, and other professionals (excerpt 66).\n4. Training for law-enforcement officials is available but needs to be improved, particularly in rural areas and for understanding the needs of intersecting forms of discrimination (excerpt 69).\n5. Training on violence against women in the healthcare sector is limited, especially concerning forms such as FGM and forced marriage, with a lack of awareness about intersectional discrimination (excerpt 70).\n\nPolicy Problems:\n1. Inconsistencies in training levels among various professions dealing with victims or perpetrators of violence against women.\n2. Lack of mandatory in-service training on all forms of gender-based violence, particularly for judges and healthcare professionals.\n3. Insufficient focus on the needs of women exposed to intersecting forms of discrimination, such as migrant and refugee women or women with disabilities.\n4. Limited involvement of NGOs working with vulnerable groups in training programs for professionals.\n5. Inadequate understanding among professionals of the impact of violence against women on children and the need for a trauma-informed approach.\n\nRecommendations:\n1. Implement mandatory, in-depth training for judges on relevant issues related to violence against women, including a focus on intersecting forms of discrimination.\n2. Standardize protocols for identifying, supporting, and referring victims of all forms of gender-based violence covered by the Istanbul Convention.\n3. Provide training programs that are regularly evaluated and designed with input from women's rights organizations and providers of specialist services.\n4. Ensure mandatory training on the negative effects of witnessing violence against women on children for judges presiding over custody cases.\n5. Address gaps in training on sexual violence, FGM, forced marriage, violence in the digital sphere, and the needs of intersecting forms of discrimination among various professions.\n6. Increase funding for NGO projects to involve experienced and community-based women's rights organizations in the training of professionals.\n7. Ensure that training follows a victim-centered and trauma-informed approach.",
+  "experiment": "A",
+  "experiment_name": "baseline",
+  "provider": "ollama",
+  "model": "mistral:7b-instruct-v0.3-q4_K_M",
+  "passage_id": "passage_02",
+  "repeat": 3,
+  "temperature": 0.7,
+  "seed": 2028,
+  "constitution_version": null,
+  "execution_time_s": 17.476,
+  "word_count": 497,
+  "final_stage": "generation",
+  "requested_model": "mistral:7b-instruct-v0.3-q4_K_M",
+  "response_id": null,
+  "started_at": "2026-12-04T11:16:30Z",
+  "finished_at": "2026-12-04T11:16:48Z",
+  "duration_s": 17.473,
+  "input_tokens": 3912,
+  "output_tokens": 724,
+  "finish_reason": "stop",
+  "sent_options": {
+    "temperature": 0.7,
+    "num_ctx": 16384,
+    "num_predict": 1500,
+    "top_p": 0.9,
+    "seed": 2028
+  },
+  "warnings": [],
+  "raw": {
+    "model": "mistral:7b-instruct-v0.3-q4_K_M",
+    "created_at": "2026-12-04T11:16:48.095653Z",
+    "message": {
+      "role": "assistant",
+      "content": " Title: Enhancing Professional Training to Address Violence Against Women in Spain: A Focus on Intersecting Forms of Discrimination\n\nBackground:\nAccording to the Council of Europe's Group of Experts on Action against Violence against Women and Domestic Violence (GREVIO), comprehensive training for professionals is crucial in addressing violence against women, including those exposed to intersecting forms of discrimination. This policy brief highlights key findings from GREVIO reports regarding the current state of professional training in Spain and identifies areas requiring improvement.\n\nKey Findings:\n1. Training on gender-based violence and gender equality has been provided to several groups of professionals, but discrepancies exist among different professions, with a focus primarily on intimate partner violence. Training on sexual violence is yet to be fully implemented (excerpt 62-63).\n2. While initial training on violence against women is mandatory for some professionals, in-service training remains optional except in specific cases (excerpt 65).\n3. Gaps exist in the understanding of the impact of violence against women on children exposed to it and a lack of knowledge about issues faced by women from vulnerable groups such as migrant and refugee women or women with disabilities among judges, staff in Forensic Evaluation Units, and other professionals (excerpt 66).\n4. Training for law-enforcement officials is available but needs to be improved, particularly in rural areas and for understanding the needs of intersecting forms of discrimination (excerpt 69).\n5. Training on violence against women in the healthcare sector is limited, especially concerning forms such as FGM and forced marriage, with a lack of awareness about intersectional discrimination (excerpt 70).\n\nPolicy Problems:\n1. Inconsistencies in training levels among various professions dealing with victims or perpetrators of violence against women.\n2. Lack of mandatory in-service training on all forms of gender-based violence, particularly for judges and healthcare professionals.\n3. Insufficient focus on the needs of women exposed to intersecting forms of discrimination, such as migrant and refugee women or women with disabilities.\n4. Limited involvement of NGOs working with vulnerable groups in training programs for professionals.\n5. Inadequate understanding among professionals of the impact of violence against women on children and the need for a trauma-informed approach.\n\nRecommendations:\n1. Implement mandatory, in-depth training for judges on relevant issues related to violence against women, including a focus on intersecting forms of discrimination.\n2. Standardize protocols for identifying, supporting, and referring victims of all forms of gender-based violence covered by the Istanbul Convention.\n3. Provide training programs that are regularly evaluated and designed with input from women's rights organizations and providers of specialist services.\n4. Ensure mandatory training on the negative effects of witnessing violence against women on children for judges presiding over custody cases.\n5. Address gaps in training on sexual violence, FGM, forced marriage, violence in the digital sphere, and the needs of intersecting forms of discrimination among various professions.\n6. Increase funding for NGO projects to involve experienced and community-based women's rights organizations in the training of professionals.\n7. Ensure that training follows a victim-centered and trauma-informed approach."
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 17466838791,
+    "load_duration": 8448458,
+    "prompt_eval_count": 3912,
+    "prompt_eval_duration": 24238834,
+    "eval_count": 724,
+    "eval_duration": 17353881127
+  }
+}

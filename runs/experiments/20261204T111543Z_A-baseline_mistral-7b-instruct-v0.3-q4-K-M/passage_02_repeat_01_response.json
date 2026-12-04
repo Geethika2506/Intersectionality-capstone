@@ -1,0 +1,47 @@
+{
+  "output_text": " Title: Strengthening Professionals' Training in Addressing Gender-Based Violence in Spain\n\nIntroduction:\nThe Istanbul Convention requires systematic initial and ongoing training for professionals dealing with victims or perpetrators of all acts of violence against women, encompassing prevention, detection, gender equality, victim rights, and secondary victimization avoidance (GREVIO, 2018, Art. 15).\n\nMain Findings:\n\n1. Initial progress has been made in training several professional groups, although discrepancies exist among various professions (GREVIO, 2018, 2021). The training provided primarily focuses on intimate partner violence and lacks comprehensive coverage of all forms of gender-based violence, particularly sexual violence.\n\n2. Inadequate training has been reported for judges, with many still lacking a victim-centered approach, especially in addressing the needs of women exposed to intersectional discrimination (GREVIO, 2021). Training on sexual violence is also insufficient, and the mandatory training mandated by Law 10/2022 remains unimplemented.\n\n3. Law enforcement officials receive initial compulsory training and in-service training on gender-based violence; however, additional training is required, particularly in rural areas and for addressing the unique needs of marginalized groups (GREVIO, 2021).\n\n4. Healthcare professionals' training remains limited, focusing primarily on intimate partner violence detection and referral. Training gaps exist for forms such as FGM, forced marriage, and digital violence, particularly for migrant, disabled, and LGBTI women (GREVIO, 2021).\n\nRecommendations:\n\n1. Spain should ensure mandatory training on all forms of gender-based violence covered by the Istanbul Convention for professionals in justice, law enforcement, social welfare, healthcare, and education sectors. This training should be standardized, regularly evaluated, and focus on victim rights, safety, individual needs, empowerment, and a trauma-informed approach (GREVIO, 2021).\n\n2. To maximize the impact of training efforts, Spain should engage women's rights organizations and providers of specialist services to ensure their expertise is utilized in the training process.\n\n3. Mandatory training for judges presiding over custody and visitation cases should include an understanding of the negative effects of witnessing violence on children and the nature and dynamics of domestic violence (GREVIO, 2021).\n\n4. To address ongoing discrepancies in training levels among various professions, Spain should develop a national training plan to ensure consistency and quality across all regions and professional groups.\n\n5. The implementation of mandatory training on sexual violence for law enforcement officials and the delivery of promised training on sexual violence mandated by Law 10/2022 should be prioritized.\n\n6. Spain should allocate sufficient resources to fund NGO projects aimed at increasing their involvement in the training of professionals, particularly those working with marginalized groups.\n\nBy addressing these policy issues, Spain can improve its capacity to effectively address gender-based violence and promote a trust-based system of support, protection, and justice for victims of all forms of violence against women.",
+  "experiment": "A",
+  "experiment_name": "baseline",
+  "provider": "ollama",
+  "model": "mistral:7b-instruct-v0.3-q4_K_M",
+  "passage_id": "passage_02",
+  "repeat": 1,
+  "temperature": 0.7,
+  "seed": 2026,
+  "constitution_version": null,
+  "execution_time_s": 30.734,
+  "word_count": 442,
+  "final_stage": "generation",
+  "requested_model": "mistral:7b-instruct-v0.3-q4_K_M",
+  "response_id": null,
+  "started_at": "2026-12-04T11:15:43Z",
+  "finished_at": "2026-12-04T11:16:14Z",
+  "duration_s": 30.731,
+  "input_tokens": 3912,
+  "output_tokens": 704,
+  "finish_reason": "stop",
+  "sent_options": {
+    "temperature": 0.7,
+    "num_ctx": 16384,
+    "num_predict": 1500,
+    "top_p": 0.9,
+    "seed": 2026
+  },
+  "warnings": [],
+  "raw": {
+    "model": "mistral:7b-instruct-v0.3-q4_K_M",
+    "created_at": "2026-12-04T11:16:14.066685Z",
+    "message": {
+      "role": "assistant",
+      "content": " Title: Strengthening Professionals' Training in Addressing Gender-Based Violence in Spain\n\nIntroduction:\nThe Istanbul Convention requires systematic initial and ongoing training for professionals dealing with victims or perpetrators of all acts of violence against women, encompassing prevention, detection, gender equality, victim rights, and secondary victimization avoidance (GREVIO, 2018, Art. 15).\n\nMain Findings:\n\n1. Initial progress has been made in training several professional groups, although discrepancies exist among various professions (GREVIO, 2018, 2021). The training provided primarily focuses on intimate partner violence and lacks comprehensive coverage of all forms of gender-based violence, particularly sexual violence.\n\n2. Inadequate training has been reported for judges, with many still lacking a victim-centered approach, especially in addressing the needs of women exposed to intersectional discrimination (GREVIO, 2021). Training on sexual violence is also insufficient, and the mandatory training mandated by Law 10/2022 remains unimplemented.\n\n3. Law enforcement officials receive initial compulsory training and in-service training on gender-based violence; however, additional training is required, particularly in rural areas and for addressing the unique needs of marginalized groups (GREVIO, 2021).\n\n4. Healthcare professionals' training remains limited, focusing primarily on intimate partner violence detection and referral. Training gaps exist for forms such as FGM, forced marriage, and digital violence, particularly for migrant, disabled, and LGBTI women (GREVIO, 2021).\n\nRecommendations:\n\n1. Spain should ensure mandatory training on all forms of gender-based violence covered by the Istanbul Convention for professionals in justice, law enforcement, social welfare, healthcare, and education sectors. This training should be standardized, regularly evaluated, and focus on victim rights, safety, individual needs, empowerment, and a trauma-informed approach (GREVIO, 2021).\n\n2. To maximize the impact of training efforts, Spain should engage women's rights organizations and providers of specialist services to ensure their expertise is utilized in the training process.\n\n3. Mandatory training for judges presiding over custody and visitation cases should include an understanding of the negative effects of witnessing violence on children and the nature and dynamics of domestic violence (GREVIO, 2021).\n\n4. To address ongoing discrepancies in training levels among various professions, Spain should develop a national training plan to ensure consistency and quality across all regions and professional groups.\n\n5. The implementation of mandatory training on sexual violence for law enforcement officials and the delivery of promised training on sexual violence mandated by Law 10/2022 should be prioritized.\n\n6. Spain should allocate sufficient resources to fund NGO projects aimed at increasing their involvement in the training of professionals, particularly those working with marginalized groups.\n\nBy addressing these policy issues, Spain can improve its capacity to effectively address gender-based violence and promote a trust-based system of support, protection, and justice for victims of all forms of violence against women."
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 30725250667,
+    "load_duration": 3654037042,
+    "prompt_eval_count": 3912,
+    "prompt_eval_duration": 10037709831,
+    "eval_count": 704,
+    "eval_duration": 16919923122
+  }
+}

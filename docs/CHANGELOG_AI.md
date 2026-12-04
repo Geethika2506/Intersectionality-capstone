@@ -1,5 +1,12 @@
 # AI change log
 
+## 2026-12-04 — Mistral runs for passage_02
+
+- Ran `run_experiment.py run --experiment all --passage passage_02` on Ollama `mistral:7b-instruct-v0.3-q4_K_M`. A, B and C each finished 3/3 with `finish_reason=stop` and no warnings.
+- Folders: `20261204T111543Z_A-baseline_…`, `20261204T111648Z_B-constitutional_…`, `20261204T111750Z_C-self_critique_…`.
+- Word counts stayed over the 400-word target except B repeat 01 (352). C revisions were 557 / 555 / 502 words.
+- These folders contain passage_02 only, matching the earlier passage_01-only runs. Review still needs both passages in one folder.
+
 ## 2026-12-04 — First Mistral runs (passage_01 only)
 
 - Ran `run_experiment.py run --experiment all --passage passage_01`: A, B and C each 3/3 ok.

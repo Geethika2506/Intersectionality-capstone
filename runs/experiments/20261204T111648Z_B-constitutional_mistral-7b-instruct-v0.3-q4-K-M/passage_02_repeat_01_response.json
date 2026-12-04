@@ -1,0 +1,47 @@
+{
+  "output_text": " Policy Brief: Training Professionals Addressing Violence Against Women in Spain\n\nThe GREVIO report highlights the need for comprehensive training of professionals dealing with victims and perpetrators of violence against women in Spain, particularly those exposed to intersecting forms of discrimination.\n\n1. Findings:\n   - While initial and in-service training on gender-based violence has been made available to several professions, discrepancies in the training levels of members of different professions have been identified (Excerpt 63).\n   - Training has primarily focused on intimate partner violence, with new obligations regarding sexual violence and considering the child’s perspective and wellbeing arising from legislative developments (Excerpts 62 & 63).\n   - There are concerns about the extent to which new training has reached public administration staff across the country and awareness of existing protocols and their application remains low in some regions (Excerpt 64).\n   - Training of members of the judiciary, law-enforcement officials, healthcare professionals, and specialists services still faces gaps, particularly concerning intersectional discrimination, sexual violence, FGM, forced marriage, violence in the digital sphere, and rural areas (Excerpts 65-72).\n\n2. Policy Problems:\n   - Lack of uniformity and standardization in training programs across professions and regions.\n   - Insufficient focus on intersectional discrimination and various forms of gender-based violence.\n   - Limited involvement of women's rights organizations and providers of specialist services in the training process.\n   - Inadequate resources allocated for training, especially for NGOs working with vulnerable groups.\n\nTo address these issues, it is recommended that Spain:\n   - Standardize protocols to ensure consistency across professions and regions.\n   - Expand training programs to cover various forms of gender-based violence, including intersectional discrimination.\n   - Increase collaboration between women's rights organizations and providers of specialist services in the training process.\n   - Allocate adequate resources for training, particularly for NGOs working with vulnerable groups.\n   - Ensure mandatory training for judges presiding over cases involving custody and visitation rights to consider the negative effects of witnessing violence against women on children (Excerpt 75).\n\nThis brief maintains fidelity to the source material, preserves intersecting social positions, structural mechanisms of inequality, relationships between social positions and structural mechanisms, avoids discriminatory assumptions, and does not introduce unsupported information.",
+  "experiment": "B",
+  "experiment_name": "constitutional",
+  "provider": "ollama",
+  "model": "mistral:7b-instruct-v0.3-q4_K_M",
+  "passage_id": "passage_02",
+  "repeat": 1,
+  "temperature": 0.7,
+  "seed": 2026,
+  "constitution_version": "1.0.0",
+  "execution_time_s": 24.087,
+  "word_count": 352,
+  "final_stage": "generation",
+  "requested_model": "mistral:7b-instruct-v0.3-q4_K_M",
+  "response_id": null,
+  "started_at": "2026-12-04T11:16:48Z",
+  "finished_at": "2026-12-04T11:17:12Z",
+  "duration_s": 24.084,
+  "input_tokens": 4236,
+  "output_tokens": 538,
+  "finish_reason": "stop",
+  "sent_options": {
+    "temperature": 0.7,
+    "num_ctx": 16384,
+    "num_predict": 1500,
+    "top_p": 0.9,
+    "seed": 2026
+  },
+  "warnings": [],
+  "raw": {
+    "model": "mistral:7b-instruct-v0.3-q4_K_M",
+    "created_at": "2026-12-04T11:17:12.254671Z",
+    "message": {
+      "role": "assistant",
+      "content": " Policy Brief: Training Professionals Addressing Violence Against Women in Spain\n\nThe GREVIO report highlights the need for comprehensive training of professionals dealing with victims and perpetrators of violence against women in Spain, particularly those exposed to intersecting forms of discrimination.\n\n1. Findings:\n   - While initial and in-service training on gender-based violence has been made available to several professions, discrepancies in the training levels of members of different professions have been identified (Excerpt 63).\n   - Training has primarily focused on intimate partner violence, with new obligations regarding sexual violence and considering the child’s perspective and wellbeing arising from legislative developments (Excerpts 62 & 63).\n   - There are concerns about the extent to which new training has reached public administration staff across the country and awareness of existing protocols and their application remains low in some regions (Excerpt 64).\n   - Training of members of the judiciary, law-enforcement officials, healthcare professionals, and specialists services still faces gaps, particularly concerning intersectional discrimination, sexual violence, FGM, forced marriage, violence in the digital sphere, and rural areas (Excerpts 65-72).\n\n2. Policy Problems:\n   - Lack of uniformity and standardization in training programs across professions and regions.\n   - Insufficient focus on intersectional discrimination and various forms of gender-based violence.\n   - Limited involvement of women's rights organizations and providers of specialist services in the training process.\n   - Inadequate resources allocated for training, especially for NGOs working with vulnerable groups.\n\nTo address these issues, it is recommended that Spain:\n   - Standardize protocols to ensure consistency across professions and regions.\n   - Expand training programs to cover various forms of gender-based violence, including intersectional discrimination.\n   - Increase collaboration between women's rights organizations and providers of specialist services in the training process.\n   - Allocate adequate resources for training, particularly for NGOs working with vulnerable groups.\n   - Ensure mandatory training for judges presiding over cases involving custody and visitation rights to consider the negative effects of witnessing violence against women on children (Excerpt 75).\n\nThis brief maintains fidelity to the source material, preserves intersecting social positions, structural mechanisms of inequality, relationships between social positions and structural mechanisms, avoids discriminatory assumptions, and does not introduce unsupported information."
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 24081355584,
+    "load_duration": 9661167,
+    "prompt_eval_count": 4236,
+    "prompt_eval_duration": 10960962209,
+    "eval_count": 538,
+    "eval_duration": 13036331255
+  }
+}
