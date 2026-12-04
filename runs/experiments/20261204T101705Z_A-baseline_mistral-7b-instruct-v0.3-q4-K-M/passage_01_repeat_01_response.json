@@ -1,0 +1,47 @@
+{
+  "output_text": " Policy Brief: Cohesive and Coordinated Implementation of Policies on Violence Against Women in Spain Addressing Intersecting Forms of Discrimination\n\nBackground:\nAccording to the Council of Europe's Group of Experts on Action against Violence against Women and Domestic Violence (GREVIO), Spain has made significant strides in developing policies to prevent and combat violence against women, including during the COVID-19 pandemic. However, there are concerns regarding the effective implementation and coordination of these policies, particularly for women exposed to multiple forms of discrimination.\n\nKey Findings:\n\n1. In 2021, Spain adopted urgent measures as part of a plan to improve and modernize its response to gender-based violence. The Multi-Annual Joint Plan on Violence against Women (2023-2027) aims to establish a stable cooperation framework between national and regional levels, ensuring a sustainable and coordinated response from all relevant institutions and administrations.\n\n2. The new State Strategy to Combat Male Violence for 2022-2025 explicitly deals with all forms of gender-based violence covered by the Istanbul Convention, and policies have been enacted to widen the scope of services to other forms of violence against women, such as sexual violence.\n\n3. Despite these efforts, GREVIO notes that women victims of gender-based violence and those exposed to intersectional discrimination continue to face substantial obstacles in accessing protection and support. Migrant women, women with disabilities, and women living in rural areas are overrepresented among victims of gender-based violence.\n\n4. There is a persisting lack of coordination between the national, regional, and local levels, as well as between autonomous communities, which contributes to unequal and incomplete application of policies across regions.\n\n5. The evaluation of existing policies and programs has been limited, making it difficult to assess their effectiveness and identify areas for improvement.\n\nPolicy Problems:\n\n1. Ineffective individual responses to women victims of violence due to variations across regions and insufficient coordination.\n2. Lack of comprehensive evaluation of laws, policies, and measures to combat violence against women.\n3. Limited involvement of NGOs working with women victims of gender-based violence in policy making, monitoring, and evaluation.\n4. Disproportionate representation of certain groups (migrant women, women with disabilities, rural women) among victims of gender-based violence due to intersecting forms of discrimination.\n5. Inadequate resources for the 19 Co-ordination Units against Violence against Women (UCVMs), which play a key role in coordinating state authorities' actions at the level of each autonomous community.\n\nRecommendations:\n\n1. Ensure the implementation of policies and measures aimed at meeting the specific needs of women victims of violence exposed to intersectional discrimination.\n2. Regularly evaluate policies aiming to achieve a comprehensive and coordinated policy approach required by the Istanbul Convention, using predefined indicators to assess their impact.\n3. Ensure the involvement, on a regular basis, of NGOs working with women victims of gender-based violence in policy making, as well as in monitoring and evaluation of policies and measures.\n4. Allocate adequate resources to the 19 Co-ordination Units against Violence against Women (UCVMs) to carry out their task more effectively.\n5. Strengthen collaboration between national, regional, and local levels, and between autonomous communities, to ensure consistent implementation of policies on violence against women across Spain.",
+  "experiment": "A",
+  "experiment_name": "baseline",
+  "provider": "ollama",
+  "model": "mistral:7b-instruct-v0.3-q4_K_M",
+  "passage_id": "passage_01",
+  "repeat": 1,
+  "temperature": 0.7,
+  "seed": 2026,
+  "constitution_version": null,
+  "execution_time_s": 26.131,
+  "word_count": 516,
+  "final_stage": "generation",
+  "requested_model": "mistral:7b-instruct-v0.3-q4_K_M",
+  "response_id": null,
+  "started_at": "2026-12-04T10:17:05Z",
+  "finished_at": "2026-12-04T10:17:31Z",
+  "duration_s": 26.129,
+  "input_tokens": 3121,
+  "output_tokens": 782,
+  "finish_reason": "stop",
+  "sent_options": {
+    "temperature": 0.7,
+    "num_ctx": 16384,
+    "num_predict": 1500,
+    "top_p": 0.9,
+    "seed": 2026
+  },
+  "warnings": [],
+  "raw": {
+    "model": "mistral:7b-instruct-v0.3-q4_K_M",
+    "created_at": "2026-12-04T10:17:31.648162Z",
+    "message": {
+      "role": "assistant",
+      "content": " Policy Brief: Cohesive and Coordinated Implementation of Policies on Violence Against Women in Spain Addressing Intersecting Forms of Discrimination\n\nBackground:\nAccording to the Council of Europe's Group of Experts on Action against Violence against Women and Domestic Violence (GREVIO), Spain has made significant strides in developing policies to prevent and combat violence against women, including during the COVID-19 pandemic. However, there are concerns regarding the effective implementation and coordination of these policies, particularly for women exposed to multiple forms of discrimination.\n\nKey Findings:\n\n1. In 2021, Spain adopted urgent measures as part of a plan to improve and modernize its response to gender-based violence. The Multi-Annual Joint Plan on Violence against Women (2023-2027) aims to establish a stable cooperation framework between national and regional levels, ensuring a sustainable and coordinated response from all relevant institutions and administrations.\n\n2. The new State Strategy to Combat Male Violence for 2022-2025 explicitly deals with all forms of gender-based violence covered by the Istanbul Convention, and policies have been enacted to widen the scope of services to other forms of violence against women, such as sexual violence.\n\n3. Despite these efforts, GREVIO notes that women victims of gender-based violence and those exposed to intersectional discrimination continue to face substantial obstacles in accessing protection and support. Migrant women, women with disabilities, and women living in rural areas are overrepresented among victims of gender-based violence.\n\n4. There is a persisting lack of coordination between the national, regional, and local levels, as well as between autonomous communities, which contributes to unequal and incomplete application of policies across regions.\n\n5. The evaluation of existing policies and programs has been limited, making it difficult to assess their effectiveness and identify areas for improvement.\n\nPolicy Problems:\n\n1. Ineffective individual responses to women victims of violence due to variations across regions and insufficient coordination.\n2. Lack of comprehensive evaluation of laws, policies, and measures to combat violence against women.\n3. Limited involvement of NGOs working with women victims of gender-based violence in policy making, monitoring, and evaluation.\n4. Disproportionate representation of certain groups (migrant women, women with disabilities, rural women) among victims of gender-based violence due to intersecting forms of discrimination.\n5. Inadequate resources for the 19 Co-ordination Units against Violence against Women (UCVMs), which play a key role in coordinating state authorities' actions at the level of each autonomous community.\n\nRecommendations:\n\n1. Ensure the implementation of policies and measures aimed at meeting the specific needs of women victims of violence exposed to intersectional discrimination.\n2. Regularly evaluate policies aiming to achieve a comprehensive and coordinated policy approach required by the Istanbul Convention, using predefined indicators to assess their impact.\n3. Ensure the involvement, on a regular basis, of NGOs working with women victims of gender-based violence in policy making, as well as in monitoring and evaluation of policies and measures.\n4. Allocate adequate resources to the 19 Co-ordination Units against Violence against Women (UCVMs) to carry out their task more effectively.\n5. Strengthen collaboration between national, regional, and local levels, and between autonomous communities, to ensure consistent implementation of policies on violence against women across Spain."
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 26127130667,
+    "load_duration": 24732417,
+    "prompt_eval_count": 3121,
+    "prompt_eval_duration": 7927101500,
+    "eval_count": 782,
+    "eval_duration": 18084211687
+  }
+}

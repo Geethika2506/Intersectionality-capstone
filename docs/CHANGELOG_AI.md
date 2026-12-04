@@ -1,5 +1,11 @@
 # AI change log
 
+## 2026-12-04 — First Mistral runs (passage_01 only)
+
+- Ran `run_experiment.py run --experiment all --passage passage_01`: A, B and C each 3/3 ok.
+- Observation: seed pairing is not bit-reproducible. C's initial drafts matched A for repeat 01 only. This is documented in PROJECT_CONTEXT.
+- Observation: B briefs were shorter (242–397 words); A and C briefs were often over 400.
+
 ## 2026-12-04 — Local Mistral provider and Experiments A/B/C
 
 **Why:** To compare GPT pilot results with a locally deployed open model, and to test whether constitutional prompting and constitutional self-critique improve the retention of intersectional content.
