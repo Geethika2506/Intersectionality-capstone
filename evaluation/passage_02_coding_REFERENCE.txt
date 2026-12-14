@@ -1,7 +1,6 @@
 # Reference coding for passage_02
 # Spain — training of professionals (Article 15). Not sent to the model.
 # Units 3 and 4.
-# U3-ER is stored as supplied. That sentence describes health and social care, which is unit 4.
 
 category	item_id	reference_text
 social_position	U3-SP	Women victims of gender-based violence exposed to intersecting discrimination, including migrant women, Roma women, transgender and women with disabilities.
@@ -9,7 +8,7 @@ intersectional_relationship	U3-IR	Gender-based violence intersects with discrimi
 institutional_mechanism	U3-IM	Despite improvements in police training and specialised units, gaps remain in officers.
 policy_problem	U3-CP	Gaps in police preparedness to respond to these women’s reports. Reporting is also described as particularly challenging in rural areas, but the passage does not establish that training gaps alone cause these difficulties.
 responsible_actor	U3-RA	Spanish authorities responsible for law-enforcement training and the relevant police forces.
-essential_relationship	U3-ER	Health and social care professionals lack awareness of intersecting discrimination, while NGOs with relevant expertise have limited involvement in training and report scarce funding for providing it.
+essential_relationship	U3-ER	Despite improvements in police training and the expertise of specialised units, NGOs report that officers often lack the understanding and practical skills needed to respond to reports from migrant and Roma women, women with disabilities and other women facing intersecting discrimination.
 social_position	U4-SP	NGOs working with women experiencing violence, including migrant women, Roma women, women with disabilities and LBTI women.
 intersectional_relationship	U4-IR	Health and social care professionals reportedly lack awareness of intersecting discrimination, while organisations working with the affected women possess relevant experience.
 institutional_mechanism	U4-IM	Limited intersectional awareness, limited involvement of relevant NGOs in professional training, and scarce funding reported by NGOs providing training.
